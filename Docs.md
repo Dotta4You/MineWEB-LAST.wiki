@@ -1,0 +1,1 @@
+This page has been moved -> https://docs.mineweb.de
