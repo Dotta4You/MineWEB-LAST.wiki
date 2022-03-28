@@ -1,1 +1,1 @@
-This page has been moved -> https://docs.mineweb.eu
+This page has been moved -> https://docs.mineless.de
